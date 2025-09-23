@@ -1,0 +1,63 @@
+
+/* ===== MindFarm — Fond Rouge Branding (Soft Central Light, Anti-Banding) =====
+   - Halo rouge doux centré (sans pixellisation)
+   - Dégradé vertical sombre
+   - Maille hex en soft-light, 1x/2x via image-set pour écrans Retina
+   - Léger "grain" pour casser tout banding sur dégradés
+*/
+
+:root{
+  --mf-hex-size:560px;     /* maille un peu plus grande pour éviter l'effet 'moiré' */
+  --mf-intensity:.60;      /* intensité globale du fond */
+  --mf-red-1: rgba(255,0,0,0.14);  /* rouge vif diffus */
+  --mf-red-2: rgba(190,0,0,0.10); /* rouge profond diffus */
+}
+
+/* Calque global de fond */
+body::before{
+  content:"";
+  position:fixed; inset:0; z-index:-1; pointer-events:none;
+
+  background-image:
+    /* Halo central large (rouge vif) */
+    radial-gradient(1400px 1000px at 50% 45%, var(--mf-red-1), transparent 75%),
+    /* Halo secondaire plus bas (rouge profond) */
+    radial-gradient(1200px 820px  at 50% 65%, var(--mf-red-2), transparent 80%),
+    /* Dégradé sombre vertical pour la profondeur */
+    linear-gradient(180deg, #0B0F14 0%, #0B0F14 42%, #07090C 100%),
+    /* Motif hex — image-set pour HiDPI */
+    image-set(
+      url('assets/bg/hex-brand-2400.webp') type('image/webp') 2x,
+      url('assets/bg/hex-brand-1600.webp') type('image/webp') 1x
+    ),
+    /* Grain léger pour casser tout banding (dithering visuel) */
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,0.06) 0 1px, transparent 1px);
+
+  background-repeat: no-repeat, no-repeat, no-repeat, repeat, repeat;
+  background-size: 1400px 1000px, 1200px 820px, cover, var(--mf-hex-size) auto, 3px 3px;
+  background-position: center 45%, center 65%, center, top left, 0 0;
+  background-attachment: scroll, scroll, fixed, fixed, scroll;
+
+  background-blend-mode: screen, screen, normal, soft-light, normal;
+  opacity: var(--mf-intensity);
+  filter: saturate(1.06) brightness(1.05);
+}
+
+/* Sections blanches : lisibilité garantie */
+section.bg-white, section[style*="background:#ffffff"], .on-white{
+  position:relative;
+}
+section.bg-white::before, section[style*="background:#ffffff"]::before, .on-white::before{
+  content:""; position:absolute; inset:0; z-index:-1;
+  background: linear-gradient(180deg, rgba(255,255,255,.74), rgba(255,255,255,.92));
+  backdrop-filter: saturate(110%) contrast(105%);
+}
+
+/* Mobile : halos un peu plus compacts + intensité plus basse */
+@media (max-width: 768px){
+  :root{ --mf-hex-size:480px; --mf-intensity:.60; }
+  body::before{
+    background-size: 1100px 800px, 900px 640px, cover, var(--mf-hex-size) auto, 4px 4px;
+    background-position: center 42%, center 64%, center, top left, 0 0;
+  }
+}

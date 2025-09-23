@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>MindFarm™ – Transforme une idée en business rentable en 30 jours</title>
+<meta content="MindFarm™ : La ferme d’idées qui se transforment en cash. 7 phases, bonus exclusifs, garantie béton. Rejoins-nous et construis une offre prête à vendre en 30 jours." name="description"/>
+<meta content="#ff0000" name="theme-color"/>
+<!-- Open Graph / Twitter -->
+<meta content="MindFarm™ – Transforme une idée en business rentable en 30 jours" property="og:title"/>
+<meta content="La ferme d’idées qui se transforment en cash. 7 phases, bonus exclusifs, garantie béton." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="/og-image.jpg" property="og:image"/>
+<meta content="https://example.com" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<!-- Tailwind (CDN) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#ff0000',
+              black: '#0b0b0b',
+              gray: '#0f1115'
+            }
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(0,0,0,0.25)'
+          },
+          borderRadius: {
+            '2xl': '1.25rem'
+          }
+        }
+      }
+    }
+  </script>
+<!-- Font: MORL (placeholder). To use Morl, drop your font files into /fonts and uncomment @font-face. -->
+<style>
+    /* Example self-host. Replace with your actual file names. */
+    /*
+    @font-face {
+      font-family: 'Morl';
+      src: url('/fonts/Morl.woff2') format('woff2');
+      font-weight: 400 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    */
+    :root { --brand-red: #ff0000; }
+    html { scroll-behavior: smooth; }
+    .font-morl { font-family: 'Morl', 'Montserrat', 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif; }
+  
+/* Apple-like premium button effects */
+.button-pro {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.button-pro:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+}
+.button-pro::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.5), transparent);
+  transform: skewX(-25deg);
+}
+.button-pro:hover::before {
+  animation: shine 0.9s forwards;
+}
+@keyframes shine {
+  100% { left: 125%; }
+}
+
+
+/* Red arrow glow on open */
+.faq-acc .faq-item.open .faq-q .mark{
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--brand) 60%, transparent))
+          drop-shadow(0 0 14px color-mix(in srgb, var(--brand) 30%, transparent));
+}
+
+</style>
+<style>
+
+/* === Scoped MindFarm Path+Cards Embed === */
+.mf-embed{position:relative; --mf-red: var(--brand-red, #ff0000); --brand1: var(--mf-red); --brand2: color-mix(in srgb, var(--mf-red) 80%, white); --brand3: color-mix(in srgb, var(--mf-red) 60%, white);}
+.mf-embed .section{max-width:100%; margin:0; padding:0}
+.mf-embed .hd{display:none}
+.mf-embed .canvas{position:relative;border-radius:24px;padding:16px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.02));
+  border:1px solid rgba(0,0,0,0.1);
+  overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.06)}
+.mf-embed .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:14px;align-items:center}
+@media (max-width: 1024px){.mf-embed .grid{grid-template-columns:1fr}}
+.mf-embed .pathwrap{position:relative;min-height:420px}
+.mf-embed svg{display:block;width:100%;height:100%}
+.mf-embed .base{stroke:rgba(255,255,255,.12); stroke-width:12; fill:none; stroke-linecap:round}
+.mf-embed .stroke{stroke:url(#mf-grad); stroke-width:6; fill:none; stroke-linecap:round; stroke-dasharray:0 1}
+.mf-embed #mf-runner{r:8; fill: var(--brand1); filter:url(#mf-glow)}
+.mf-embed .wp circle.core{fill:#fff; r:7; transition:transform .25s}
+.mf-embed .wp circle.ring{fill:none;stroke:rgba(255,255,255,.35);stroke-width:2; r:16; opacity:.78}
+.mf-embed .wp.active circle.core{transform:scale(1.25)}
+.mf-embed .wp .glow{fill:url(#mf-grad); opacity:.0; transition:opacity .25s}
+.mf-embed .wp.active .glow{opacity:.35}
+.mf-embed .cards{display:grid;gap:10px;align-content:start}
+.mf-embed .card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:14px 14px 14px 16px;
+  box-shadow:0 6px 18px rgba(0,0,0,.18);transform:translateY(6px);opacity:0;
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s, border-color .25s}
+.mf-embed .card.show{transform:translateY(0);opacity:1}
+.mf-embed .card.active{border-color:rgba(255,255,255,.22); box-shadow:0 12px 24px rgba(0,0,0,.28), 0 0 0 1px rgba(255,255,255,.06) inset}
+.mf-embed .badge{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);
+  padding:6px 10px;border-radius:999px;color:rgba(255,255,255,.70);margin-bottom:8px}
+.mf-embed .badge .num{width:18px;height:18px;display:grid;place-items:center;border-radius:999px;
+  background:linear-gradient(135deg,var(--brand1),var(--brand3)); color:#000; font-weight:800; font-size:11px}
+.mf-embed .card h3{font-size:14px;margin:0 0 4px;font-weight:800}
+.mf-embed .card p{margin:0;color:rgba(255,255,255,.70);font-size:13px}
+.mf-embed .hidden{display:none}
+.mf-embed .wp.pulse-sync circle.ring{stroke-width:3}
+.mf-embed .card.leaving{opacity:0; transform:translateY(-12px); transition:transform .28s ease, opacity .28s ease}
+
+/* Light mode overrides (Story section is light) */
+section#story .mf-embed .canvas{border-color:rgba(0,0,0,.10); box-shadow:0 10px 26px rgba(0,0,0,.08), inset 0 1px 0 rgba(255,255,255,.6)}
+section#story .mf-embed .base{stroke:rgba(0,0,0,.08)}
+section#story .mf-embed .card{background:rgba(0,0,0,.03);border-color:rgba(0,0,0,.08)}
+section#story .mf-embed .card p{color:rgba(0,0,0,.65)}
+section#story .mf-embed .badge{color:rgba(0,0,0,.60);background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.08)}
+section#story .mf-embed .card.active{ border-color: color-mix(in srgb, var(--brand1) 30%, rgba(0,0,0,.12)); box-shadow: 0 10px 24px rgba(0,0,0,.14); }
+
+</style>
+<!-- Favicon placeholder -->
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ff0000'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='62' fill='white' font-family='Arial'%3EM%3C/text%3E%3C/svg%3E" rel="icon"/>
+<!-- Structured data (Product) -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"MindFarm™","description":"Programme en 7 phases pour transformer une idée en business rentable en 30 jours.","brand":{"@type":"Brand","name":"MindFarm"},"offers":[{"@type":"Offer","priceCurrency":"EUR","price":"59.00","availability":"https://schema.org/InStock","url":"#pricing"},{"@type":"Offer","priceCurrency":"EUR","price":"79.00","availability":"https://schema.org/InStock","url":"#pricing"},{"@type":"Offer","priceCurrency":"EUR","price":"197.00","availability":"https://schema.org/InStock","url":"#pricing"}]}</script>
+<style>
+/* ===== MindFarm FAQ Premium (scoped) ===== */
+.faq-acc { --faq-border: rgba(0,0,0,.10); --faq-bg: #fff; --faq-text: #0b0b0b; --faq-muted:#5b5b5b; --brand: var(--brand-red, #ff0000); }
+section#faq { background: #fff; color: #0b0b0b; }
+.faq-acc .faq-item { border:1px solid var(--faq-border); border-radius:20px; background: var(--faq-bg); box-shadow: 0 8px 22px rgba(0,0,0,.05); overflow:hidden; }
+.faq-acc .faq-item.open { border-color: color-mix(in srgb, var(--brand) 45%, var(--faq-border)); box-shadow: 0 10px 26px rgba(0,0,0,.08), 0 0 0 1px color-mix(in srgb, var(--brand) 12%, transparent) inset; }
+.faq-acc .faq-q { width:100%; display:flex; align-items:center; gap:14px; padding:18px 20px; font-weight:800; letter-spacing:.2px; cursor:pointer; }
+.faq-acc .faq-q:hover { background: linear-gradient(180deg, rgba(0,0,0,.02), transparent); }
+.faq-acc .faq-q .mark{
+  width:0; height:0; 
+  border-top:7px solid transparent; 
+  border-bottom:7px solid transparent; 
+  border-left:10px solid var(--brand);
+  filter: drop-shadow(0 0 0 rgba(255,0,0,0));
+  transition: filter .35s ease;
+}
+.faq-acc .faq-q .title { flex:1; }
+.faq-acc .faq-q .chev { transition: transform .35s ease; }
+.faq-acc .faq-item.open .faq-q .chev { transform: rotate(180deg); }
+.faq-acc .faq-a { overflow:hidden; max-height:0; transition: max-height .45s cubic-bezier(.25,.8,.25,1), opacity .35s ease, transform .35s ease; opacity:.0; transform: translateY(-4px); }
+.faq-acc .faq-item.open .faq-a { opacity:1; transform: translateY(0); }
+.faq-acc .faq-a .inner { padding: 2px 20px 18px 44px; color: var(--faq-muted); }
+.faq-acc .faq-a p { margin:10px 0; }
+.faq-acc ul.clean { list-style:none; padding:0; margin:10px 0; }
+.faq-acc ul.clean li { display:flex; gap:10px; align-items:flex-start; margin:8px 0; }
+.faq-acc ul.clean li .tick { width:8px; height:8px; border-radius:999px; background: var(--brand); margin-top:8px; flex: 0 0 8px; }
+.faq-acc .divider { height:1px; background: linear-gradient(90deg, transparent, rgba(0,0,0,.12), transparent); margin: 6px 20px; }
+@media (prefers-reduced-motion: reduce) {
+  .faq-acc .faq-a { transition: none; }
+  .faq-acc .faq-q .chev { transition: none; }
+}
+</style>
+<link href="assets/testimonials.css" rel="stylesheet"/>
+<!-- MF: anchor-ghost style for sticky header compensation -->
+<style>
+  .anchor-ghost{position:relative; top:-96px; height:0; width:100%; display:block;}
+  @media (max-width: 768px){ .anchor-ghost{ top: -80px; } }
+</style>
+<!-- MF: og:image TODO — remplace /og-image.jpg par l’URL finale si besoin -->
+<!-- MF7:brand-vars -->
+<style>
+      :root{
+        --mf7-brand1:#E83C3C; /* base red */
+        --mf7-brand2:#FF7A4A; /* orange */
+        --mf7-brand3:#FFD257; /* warm yellow */
+      }
+    </style>
+
+  <style>
+    .faq-acc{ column-gap: 16px; }
+    @media (min-width: 1024px){ .faq-acc{ column-count: 2; } }
+    @media (max-width: 1023.98px){ .faq-acc{ column-count: 1; } }
+    .faq-item{ display: inline-block; width:100%; break-inside: avoid; -webkit-column-break-inside: avoid; margin: 0 0 16px; vertical-align: top; }
+    .faq-a{ overflow: hidden; transition: max-height .28s ease; max-height: 0; }
+  </style>
+
+
+
+
+<style>
+.card-pricing { display:flex; flex-direction:column; }
+.card-pricing .cta { margin-top:auto; }
+</style>
+
+</head>
+<body class="bg-brand-black text-white font-morl antialiased">
+<!-- Sticky top nav -->
+<header class="fixed top-0 inset-x-0 z-50 bg-black/60 backdrop-blur border-b border-white/10">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+<a class="flex items-center gap-3" href="#top">
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--brand-red)] shadow-soft">💡</span>
+<span class="text-lg tracking-wide font-semibold">MindFarm<span class="text-[var(--brand-red)]">™</span></span>
+</a>
+<nav class="hidden md:flex items-center gap-8 text-sm">
+<a class="hover:text-[var(--brand-red)]" href="#method">Méthode</a>
+<a class="hover:text-[var(--brand-red)]" href="#bonus">Bonus</a>
+<a class="hover:text-[var(--brand-red)]" href="#guarantee">Garantie</a>
+<a class="hover:text-[var(--brand-red)]" href="#pricing">Offre</a>
+<a class="hover:text-[var(--brand-red)]" href="#story">Histoire</a>
+<a class="hover:text-[var(--brand-red)]" href="#faq">FAQ</a>
+<a class="hover:text-[var(--brand-red)]" href="#apply">Coaching</a>
+</nav>
+<a class="button-pro hidden md:inline-flex items-center gap-2 rounded-2xl px-5 py-2 bg-[var(--brand-red)] text-black font-semibold shadow-soft hover:opacity-90 transition" href="#pricing">Réserver ma place</a>
+<button class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl bg-white/5 border border-white/10" id="openMenu">☰</button>
+</div>
+<!-- Mobile menu -->
+<div class="hidden md:hidden border-t border-white/10 bg-black/80 backdrop-blur" id="mobileMenu">
+<div class="max-w-7xl mx-auto px-4 py-4 grid gap-3">
+<a class="hover:text-[var(--brand-red)]" href="#method">Méthode</a>
+<a class="hover:text-[var(--brand-red)]" href="#bonus">Bonus</a>
+<a class="hover:text-[var(--brand-red)]" href="#guarantee">Garantie</a>
+<a class="hover:text-[var(--brand-red)]" href="#pricing">Offre</a>
+<a class="hover:text-[var(--brand-red)]" href="#story">Histoire</a>
+<a class="hover:text-[var(--brand-red)]" href="#faq">FAQ</a>
+<a class="hover:text-[var(--brand-red)]" href="#apply">Coaching</a>
+<a class="button-pro inline-flex items-center gap-2 rounded-2xl px-5 py-2 bg-[var(--brand-red)] text-black font-semibold shadow-soft" href="#pricing">Réserver ma place</a>
+</div>
+</div>
+</header>
+<main class="pt-24" id="top">
+<!-- HERO (ACA-style centered) -->
+<section class="relative overflow-hidden" id="hero">
+<style>
+        /* Scoped hero gradient & styles */
+        #hero .hero-bg{
+          position:absolute; inset:0;
+          background: radial-gradient(1200px 600px at 50% 115%, rgba(255,0,122,.55), transparent 60%),
+                      radial-gradient(900px 520px at 0% 110%, rgba(114,53,255,.45), transparent 55%),
+                      radial-gradient(900px 500px at 100% 110%, rgba(0,255,170,.28), transparent 55%),
+                      linear-gradient(180deg, #0B0F14 0%, #0B0F14 50%, #07090C 100%);
+          filter: saturate(120%);
+        }
+        #hero .pill{ background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); }
+        #hero .cta-white{
+          background:#fff; color:#0b0b0b; border:1px solid rgba(0,0,0,.08);
+          box-shadow: 0 10px 30px rgba(0,0,0,.25);
+        }
+        #hero .cta-white:hover{ transform: translateY(-1px); }
+        #hero .trust small{letter-spacing:.18em}
+      </style>
+<div class="hero-bg"></div>
+<div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-28 sm:py-32 text-center">
+<div class="inline-flex items-center justify-center">
+<span class="pill inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs uppercase tracking-widest text-white/80">Nouvelle version 2025</span>
+</div>
+<h1 class="mt-6 text-[40px] sm:text-6xl lg:text-7xl font-extrabold leading-[1.05]">Transforme une idée en business rentable en 30 jours.</h1>
+<p class="mt-6 max-w-3xl mx-auto text-white/80 text-base sm:text-lg">MindFarm™ est la première ferme à business : tu plantes une idée, tu récoltes un empire. Ici, ton imagination se transforme en stratégie. Chaque graine que tu poses est cultivée, validée et monétisée jusqu’à devenir un actif qui travaille pour toi.</p>
+<div class="mt-10 flex items-center justify-center">
+<a class="button-pro cta-white inline-flex items-center gap-2 rounded-[2rem] px-7 py-3 text-base font-semibold" href="#apply">
+            Rejoindre MindFarm <span aria-hidden="true">›</span>
+</a>
+</div>
+<div class="trust mt-14 flex flex-wrap items-center justify-center gap-10 text-white/80"><div class="text-center">
+<div class="text-xl font-bold">+1 500</div>
+<small class="uppercase text-xs text-white/60">clients</small>
+</div>
+<div class="text-center">
+<div class="text-xl font-bold">+6 M€</div>
+<small class="uppercase text-xs text-white/60">générés</small>
+</div>
+</div>
+</div>
+</section>
+<!-- MARQUEE (défilement mots-clés) -->
+<section class="relative border-y border-white/10 bg-black">
+<div class="overflow-hidden">
+<div class="marquee-track flex whitespace-nowrap py-4 text-lg font-bold tracking-widest text-white/70">
+<div class="marquee-content flex">
+<span class="mx-8 text-[var(--brand-red)]">Idées</span>
+<span class="mx-8">Stratégie</span>
+<span class="mx-8 text-[var(--brand-red)]">Storytelling</span>
+<span class="mx-8">HypeLoop™</span>
+<span class="mx-8 text-[var(--brand-red)]">Vortex™</span>
+<span class="mx-8">Clone Invisible™</span>
+<span class="mx-8 text-[var(--brand-red)]">Effet Hydra™</span>
+<span class="mx-8">Héritage Numérique™</span>
+</div>
+<div class="marquee-content flex">
+<span class="mx-8 text-[var(--brand-red)]">Idées</span>
+<span class="mx-8">Stratégie</span>
+<span class="mx-8 text-[var(--brand-red)]">Storytelling</span>
+<span class="mx-8">HypeLoop™</span>
+<span class="mx-8 text-[var(--brand-red)]">Vortex™</span>
+<span class="mx-8">Clone Invisible™</span>
+<span class="mx-8 text-[var(--brand-red)]">Effet Hydra™</span>
+<span class="mx-8">Héritage Numérique™</span>
+</div>
+</div>
+</div>
+</section>
+<style>
+      @keyframes marquee-loop {
+        0% { transform: translateX(0%); }
+        100% { transform: translateX(-50%); }
+      }
+      .marquee-track {
+        animation: marquee-loop 20s linear infinite;
+      }
+      .marquee-content {
+        flex-shrink: 0;
+      }
+    </style>
+<!-- DIFFERENCIATEUR -->
+<section class="relative">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="grid lg:grid-cols-2 gap-10 items-start">
+<div>
+<h2 class="text-3xl sm:text-4xl font-bold">La ferme d’idées qui se transforment en <span class="text-[var(--brand-red)]">cash</span></h2>
+<p class="mt-4 text-white/80">Contrairement aux programmes qui t’expliquent “comment lancer un business”, MindFarm™ t’apprend à <strong class="text-white">cultiver</strong>, <strong class="text-white">structurer</strong> et <strong class="text-white">monétiser</strong> un flux d’idées.</p>
+</div>
+<ul class="grid gap-4">
+<li class="flex gap-3 items-start"><span class="mt-1 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>Plus de panne d’inspiration : un système pour produire des idées exploitables en continu.</li>
+<li class="flex gap-3 items-start"><span class="mt-1 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>Chaque idée passe au broyeur : validation, packaging, pricing, go-to-market.</li>
+<li class="flex gap-3 items-start"><span class="mt-1 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>Des actifs prêts à brancher : scripts, tunnels, masterclass Hype Loop™, tracker.</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- METHODE 7 PHASES -->
+<section class="mf7-section" id="method" style="background:#ffffff;color:#0b0b0b">
+<style>
+    /* ====== MF7 (self-contained) ====== */
+    .mf7-wrap{max-width:1160px;margin:0 auto;padding:80px 20px}
+    .mf7-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-end}
+    .mf7-title{font:800 40px/1.1 Inter,system-ui,Arial,sans-serif;margin:0}
+    .mf7-sub{margin:.5rem 0 0;color:rgba(0,0,0,.65)}
+    .mf7-cta{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(0,0,0,.12);padding:10px 14px;border-radius:14px}
+    .mf7-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center;margin-top:24px}
+    @media (max-width:900px){.mf7-grid{grid-template-columns:1fr}}
+    .mf7-canvas{min-height:420px;border:1px solid rgba(0,0,0,.08);border-radius:16px;background:linear-gradient(#fafafa,#fff);box-shadow:0 10px 26px rgba(0,0,0,.08), inset 0 1px 0 rgba(255,255,255,.6);padding:8px}
+    .mf7-cards .card{border:1px solid rgba(0,0,0,.10);border-radius:16px;padding:14px;background:rgba(0,0,0,.03);margin-bottom:10px;transition:box-shadow .25s, border-color .25s}
+    .mf7-cards .card.active{border-color: color-mix(in srgb, var(--mf7-brand1) 30%, rgba(0,0,0,.12)); box-shadow: 0 10px 24px rgba(0,0,0,.14) }
+    .mf7-cards .badge{display:inline-flex;gap:10px;align-items:center;background:rgba(0,0,0,.04);border:1px solid rgba(0,0,0,.08);border-radius:999px;padding:4px 10px;color:rgba(0,0,0,.6);font-size:12px}
+    .mf7-cards .num{display:inline-flex;width:26px;height:26px;border-radius:999px;align-items:center;justify-content:center;background:#fff;border:1px solid rgba(0,0,0,.12);font-weight:700}
+    /* SVG Path styling */
+    #mf7-svg .base{fill:none;stroke:rgba(0,0,0,.08);stroke-width:2}
+    #mf7-svg .stroke{fill:none;stroke:url(#mf7-grad);stroke-width:3;stroke-linecap:round}
+    #mf7-svg #runner{fill:var(--mf7-brand1);filter:url(#mf7-glow)}
+    #mf7-svg .wp .glow{fill:var(--mf7-brand1);opacity:.08}
+    #mf7-svg .wp .ring{fill:none;stroke:rgba(0,0,0,.25);stroke-width:1.5;r:10}
+    #mf7-svg .wp.active .ring{stroke:var(--mf7-brand1);}
+    #mf7-svg .wp .core{fill:#fff;r:4;stroke:var(--mf7-brand1);stroke-width:1}
+  </style>
+<div class="mf7-wrap">
+<div class="mf7-head">
+<div>
+<h2 class="mf7-title">La Méthode en 7 Phases</h2>
+<p class="mf7-sub">Du chaos d’un carnet d’idées à une offre vendable avec un tunnel qui convertit.</p>
+</div>
+<a class="mf7-cta" href="#pricing">Je veux le système</a>
+</div>
+<div class="mf7-grid">
+<div class="mf7-canvas">
+<svg height="100%" id="mf7-svg" preserveaspectratio="xMidYMid meet" viewbox="0 0 620 520" width="100%">
+<defs>
+<lineargradient id="mf7-grad" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="var(--mf7-brand1)"></stop>
+<stop offset="50%" stop-color="var(--mf7-brand2)"></stop>
+<stop offset="100%" stop-color="var(--mf7-brand3)"></stop>
+</lineargradient>
+<filter height="200%" id="mf7-glow" width="200%" x="-50%" y="-50%">
+<fegaussianblur result="b" stddeviation="6"></fegaussianblur>
+<femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+</defs>
+<path class="base" d="M40,460 C160,460 160,120 300,120 S440,460 580,460" id="mf7-base"></path>
+<path class="stroke" d="M40,460 C160,460 160,120 300,120 S440,460 580,460" id="mf7-stroke"></path>
+<circle id="runner" r="8"></circle>
+<g id="mf7-wps"></g>
+</svg>
+</div>
+<div class="mf7-cards" id="mf7-cards">
+<div class="card" data-step="0">
+<span class="badge"><span class="num">01</span> Extraction &amp; Clarification</span>
+<h3>On cartographie tes idées</h3>
+<p>On trie, on écarte, on garde l’or.</p>
+</div>
+<div class="card" data-step="1">
+<span class="badge"><span class="num">02</span> Validation Terrain</span>
+<h3>On valide par le marché</h3>
+<p>Signaux d’achat concrets, zéro blabla.</p>
+</div>
+<div class="card" data-step="2">
+<span class="badge"><span class="num">03</span> Packaging &amp; Positionnement</span>
+<h3>On trouve l’angle &amp; la promesse</h3>
+<p>Nom, brand, différenciation.</p>
+</div>
+<div class="card" data-step="3">
+<span class="badge"><span class="num">04</span> Offre Irrésistible</span>
+<h3>On assemble les 8 briques</h3>
+<p>Offre qui fait acheter sans forcer.</p>
+</div>
+<div class="card" data-step="4">
+<span class="badge"><span class="num">05</span> Scénario Viral Invisible</span>
+<h3>On scénarise le désir</h3>
+<p>Storytelling, hook, structure.</p>
+</div>
+<div class="card" data-step="5">
+<span class="badge"><span class="num">06</span> Tunnel de Vente</span>
+<h3>On branche le Vortex™</h3>
+<p>Modèles &gt;30% de conversion.</p>
+</div>
+<div class="card" data-step="6">
+<span class="badge"><span class="num">07</span> Lancement &amp; Hype Loop™</span>
+<h3>On lance puis on passe en evergreen</h3>
+<p>Anticipation → conversion → scale.</p>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // MF7 runner init
+    (function(){
+      const host = document.currentScript.closest('.mf7-section');
+      const svg = host.querySelector('#mf7-svg');
+      const path = host.querySelector('#mf7-stroke');
+      const runner = host.querySelector('#runner');
+      const wpsGroup = host.querySelector('#mf7-wps');
+      const cards = Array.from(host.querySelectorAll('#mf7-cards .card'));
+      if(!path || !runner || !wpsGroup || !cards.length) return;
+
+      const total = path.getTotalLength();
+      path.style.strokeDasharray = total + ' ' + total;
+      path.style.strokeDashoffset = total;
+
+      const ts = [0.00, 0.16, 0.32, 0.48, 0.64, 0.80, 0.96]; // 7 steps
+      const waypoints = ts.map((t,i)=>{
+        const pt = path.getPointAtLength(t*total);
+        const g = document.createElementNS('http://www.w3.org/2000/svg','g');
+        g.setAttribute('class','wp'); g.setAttribute('data-i',i);
+        g.setAttribute('transform', `translate(${pt.x},${pt.y})`);
+        const glow = document.createElementNS('http://www.w3.org/2000/svg','circle'); glow.setAttribute('class','glow'); glow.setAttribute('r','26');
+        const ring = document.createElementNS('http://www.w3.org/2000/svg','circle'); ring.setAttribute('class','ring'); ring.setAttribute('r','10');
+        const core = document.createElementNS('http://www.w3.org/2000/svg','circle'); core.setAttribute('class','core'); core.setAttribute('r','4');
+        g.appendChild(glow); g.appendChild(ring); g.appendChild(core);
+        wpsGroup.appendChild(g);
+        return g;
+      });
+
+      const DURATION = 14000;
+      const ease = (x)=> x<.5? 2*x*x : 1 - Math.pow(-2*x+2,2)/2;
+      let start = performance.now();
+      let prevIdx = -1;
+
+      function loop(now){
+        const t = ((now - start) % DURATION) / DURATION; // 0..1
+        // locate segment
+        let seg = ts.length - 2;
+        for (let i=0; i<ts.length-1; i++){ if (t >= ts[i] && t < ts[i+1]) { seg = i; break; } }
+        const t0 = ts[seg], t1 = ts[seg+1];
+        const L0 = total * t0, L1 = total * t1;
+        const u = (t - t0) / (t1 - t0);
+        const uE = ease(u);
+        const len = L0 + (L1 - L0) * uE;
+        path.style.strokeDashoffset = (total - len);
+        const pt = path.getPointAtLength(len);
+        runner.setAttribute('cx', pt.x); runner.setAttribute('cy', pt.y);
+
+        // active step
+        let idx = 0;
+        for (let i=0;i<ts.length;i++) if(t >= ts[i]) idx = i;
+        if(idx !== prevIdx){
+          cards.forEach((c,i)=>{
+            c.classList.toggle('active', i===idx);
+          });
+          waypoints.forEach((wp,i)=> wp.classList.toggle('active', i===idx));
+          prevIdx = idx;
+        }
+
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</section>
+<section class="mfres-section" id="results" style="background:#101010;color:#ffffff">
+<style>
+    .mfres-wrap{max-width:1160px;margin:0 auto;padding:80px 20px}
+    .mfres-title{font:800 36px/1.1 Inter,system-ui,Arial,sans-serif;margin:0 0 8px}
+    .mfres-grid{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}
+    @media (max-width:900px){.mfres-grid{grid-template-columns:1fr}}
+    .mfres-card{border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.05);padding:20px}
+    .mfres-od{font:800 44px/1 Inter,system-ui,Arial,sans-serif;letter-spacing:.5px}
+    .mfres-sub{color:rgba(255,255,255,.7);margin-top:6px}
+  </style>
+<div class="mfres-wrap">
+<h2 class="mfres-title">Des résultats concrets</h2>
+<div class="mfres-grid"><div class="mfres-card"><div class="od mfres-od" data-suffix="+" data-to="1500">0</div><p class="mfres-sub">membres / alumni actifs</p></div><div class="mfres-card"><div class="od mfres-od" data-format="rating" data-to="4.8">0</div><p class="mfres-sub">note moyenne</p></div><div class="mfres-card"><div class="od mfres-od" data-format="pct" data-to="94">0</div><p class="mfres-sub">lancent en ≤ 30 jours</p></div></div>
+</div>
+</section>
+<!-- BONUS -->
+<section class="relative" id="bonus">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-3xl sm:text-4xl font-extrabold">Bonus Exclusifs = Arsenal MindFarm</h2>
+<p class="mt-3 text-white/75">Des ressources concrètes, jamais vues sur le marché FR, pour aller plus vite que tout le monde.</p>
+</div>
+<div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+<article class="rounded-2xl border border-white/10 p-6 bg-white/5">
+<h3 class="font-bold">Coffre-fort MindFarm™</h3>
+<p class="text-sm text-white/70 mt-2">50+ idées validées, prêtes à monétiser. Tu choisis, tu exécutes.</p>
+</article>
+<article class="rounded-2xl border border-white/10 p-6 bg-white/5">
+<h3 class="font-bold">10 Scripts Storytelling</h3>
+<p class="text-sm text-white/70 mt-2">Vidéos &amp; posts viraux. Hook, structure, CTA : prêt-à-poster.</p>
+</article>
+<article class="rounded-2xl border border-white/10 p-6 bg-white/5">
+<h3 class="font-bold">5 Tunnels “Plug &amp; Play”</h3>
+<p class="text-sm text-white/70 mt-2">Modèles testés à +30% conversion. Copy + design + logique.</p>
+</article>
+<article class="rounded-2xl border border-white/10 p-6 bg-white/5">
+<h3 class="font-bold">Masterclass Hype Loop™</h3>
+<p class="text-sm text-white/70 mt-2">Créer une attente massive avant lancement. Mode tornade.</p>
+</article>
+<article class="rounded-2xl border border-white/10 p-6 bg-white/5">
+<h3 class="font-bold">Audit 1:1 (20 premiers)</h3>
+<p class="text-sm text-white/70 mt-2">Correction de l’offre/tunnel avant lancement. Tu pars droit.</p>
+</article>
+<article class="rounded-2xl border border-white/10 p-6 bg-white/5">
+<h3 class="font-bold">Coaching 1:1 sur 1 mois</h3>
+<p class="text-sm text-white/70 mt-2">Suivi action + accountability. Tu n’es plus seul.</p>
+</article>
+<article class="rounded-2xl border border-white/10 p-6 bg-white/5 md:col-span-2 lg:col-span-3">
+<h3 class="font-bold">MindFarm Tracker™</h3>
+<p class="text-sm text-white/70 mt-2">Google Sheet / Notion premium pour mesurer, tester, suivre.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- GARANTIE -->
+<!-- PRICING -->
+<section class="relative" id="pricing">
+<!-- MF: ghost anchors for checkout targets -->
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="text-3xl sm:text-4xl font-extrabold">Choisis ton plan</h2>
+<p class="mt-3 text-lg text-white/70">Abonnement mensuel — annule quand tu veux.</p><!-- Remplacement de la phrase par le compte à rebours 24h -->
+<div class="mt-3 text-2xl font-bold text-[var(--brand-red)] tracking-widest" id="countdown"></div>
+</div>
+<div class="mt-10 grid md:grid-cols-3 gap-6">
+<!-- Standard -->
+<div class="rounded-2xl border border-white/10 p-6 bg-white/5 flex flex-col">
+<h3 class="text-xl font-bold">Standard</h3>
+<p class="mt-2 text-white/70">7 phases + Coffre-fort + scripts + tunnels</p>
+<div class="mt-6 text-4xl font-extrabold">59€/mois</div>
+
+<ul class="mt-6 grid gap-2 text-sm">
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Accès complet aux 7 phases</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Coffre-fort MindFarm™ — 50 idées validées</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>10 scripts storytelling</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>5 tunnels plug and play testés</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Outils MindFarm™ — Notion et Sheet base</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Masterclass Hype Loop™</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Plan Empire™ — suivi 60 jours</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Accès à vie aux futures versions</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>MindFarm Tracker™ — version complète</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Groupe privé + replays + badge MindFarmer™</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Audit 1:1 offre et tunnel</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Coaching 1:1 prioritaire — 2×60’ sur 60 jours</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Feedbacks vocaux — 30 jours</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Audit complet tunnel et branding</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Roadmap scaling personnalisée — 90 jours</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Priorité support et backstage, bêtas et early access</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Hall of MindFarm — mise en avant</span></li>
+</ul>
+
+<div class="cta mt-6"><a class="button-pro mt-8 inline-flex items-center justify-center rounded-2xl px-5 py-3 bg-[var(--brand-red)] text-black font-bold shadow-soft hover:opacity-90" href="https://buy.stripe.com/14A7sKcEPc8t7094onbo40s">Réserver Standard</a></div>
+</div>
+<!-- Premium -->
+<div class="rounded-2xl border border-white/10 p-6 bg-white/10 flex flex-col ring-2 ring-[var(--brand-red)] relative">
+<div class="absolute top-3 right-3 text-xs uppercase tracking-widest px-2 py-1 rounded-full bg-[var(--brand-red)] text-black font-bold">Recommandé 💎</div>
+<h3 class="mt-3 text-xl font-bold">Premium</h3>
+<p class="mt-2 text-white/70">Programme complet + Plan Empire 60 j + bonus exclusifs</p>
+<div class="mt-6 text-4xl font-extrabold">79€/mois</div>
+
+<ul class="mt-6 grid gap-2 text-sm">
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Accès complet aux 7 phases</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Coffre-fort MindFarm™ — 50 idées validées</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>10 scripts storytelling</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>5 tunnels plug and play testés</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Outils MindFarm™ — Notion et Sheet base</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Masterclass Hype Loop™</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Plan Empire™ — suivi 60 jours</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Accès à vie aux futures versions</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>MindFarm Tracker™ — version complète</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Groupe privé + replays + badge MindFarmer™</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Audit 1:1 offre et tunnel</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Feedbacks vocaux — 30 jours</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Coaching 1:1 prioritaire — 2×60’ sur 60 jours</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Audit complet tunnel et branding</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Roadmap scaling personnalisée — 90 jours</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Priorité support et backstage, bêtas et early access</span></li>
+  <li class="flex items-start gap-2 text-white/50 ">❌ <span class="line-through">Hall of MindFarm — mise en avant</span></li>
+</ul>
+
+<div class="cta mt-6"><a class="button-pro mt-8 inline-flex items-center justify-center rounded-2xl px-5 py-3 bg-[var(--brand-red)] text-black font-bold shadow-soft hover:opacity-90" href="https://buy.stripe.com/dRm4gy5cn3BX1FPbQPbo40t">Réserver Premium</a></div>
+</div>
+<!-- VIP -->
+<div class="rounded-2xl border border-white/10 p-6 bg-white/5 flex flex-col">
+<h3 class="text-xl font-bold">VIP</h3>
+<p class="mt-2 text-white/70">Coaching 1:1 prioritaire + roadmap scaling 90 j + accès à vie</p>
+<div class="mt-6 text-4xl font-extrabold">197€/mois</div>
+
+<ul class="mt-6 grid gap-2 text-sm">
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Accès complet aux 7 phases</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Coffre-fort MindFarm™ — 50 idées validées</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>10 scripts storytelling</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>5 tunnels plug and play testés</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Outils MindFarm™ — Notion et Sheet base</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Masterclass Hype Loop™</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Plan Empire™ — suivi 60 jours</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Accès à vie aux futures versions</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>MindFarm Tracker™ — version complète</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Groupe privé + replays + badge MindFarmer™</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Audit 1:1 offre et tunnel</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Coaching 1:1 prioritaire — 2×60’ sur 60 jours</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Feedbacks vocaux — 30 jours</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Audit complet tunnel et branding</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Roadmap scaling personnalisée — 90 jours</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Priorité support et backstage, bêtas et early access</span></li>
+  <li class="flex items-start gap-2 text-white/90">✅ <span>Hall of MindFarm — mise en avant</span></li>
+</ul>
+
+<div class="cta mt-6"><a class="button-pro mt-8 inline-flex items-center justify-center rounded-2xl px-5 py-3 bg-[var(--brand-red)] text-black font-bold shadow-soft hover:opacity-90" href="https://buy.stripe.com/4gMeVc7kvdcxgAJbQPbo40u">Réserver VIP</a></div>
+</div>
+</div>
+</div></section><section class="relative bg-white text-black" id="guarantee">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="grid lg:grid-cols-2 gap-8 items-center">
+<div class="rounded-2xl border border-black/10 p-8 shadow-sm bg-white">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black text-white text-xs">Garantie béton</div>
+<h3 class="mt-4 text-2xl font-extrabold">Ton offre prête ou <span class="text-[var(--brand-red)]">100% remboursé</span> en 30 jours</h3>
+<p class="mt-3 text-black/70">Suis le système, applique les tâches. Si ton offre n’est pas prête à vendre en 30 jours, on te rembourse. <span class="text-black/60">(Détails &amp; conditions dans les CGV)</span>.</p>
+</div>
+<div class="rounded-2xl border border-black/10 p-8 bg-gradient-to-br from-white to-[#f7f7f7]">
+<ul class="grid gap-3 text-sm text-black/70">
+<li class="flex gap-2">✅ Process clair, étape par étape</li>
+<li class="flex gap-2">✅ Ressources prêtes à l’emploi</li>
+<li class="flex gap-2">✅ Support sous 24h</li>
+<li class="flex gap-2">✅ Coaching 1:1 &amp; accountability</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- STORYTELLING -->
+<section class="relative bg-white text-black" id="story">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="grid lg:grid-cols-2 gap-12 items-start">
+<div>
+<h2 class="text-3xl sm:text-4xl font-extrabold">L’histoire : de l’échec à MindFarm™</h2>
+<p class="mt-4 text-black/70">En 2019, j’avais un carnet rempli d’idées. Mais comme 95% des créateurs, je les laissais mourir. Enthousiasme → tentative → échec. Toujours le même cycle.</p>
+<p class="mt-4 text-black/70">Avec du recul, ces mêmes idées auraient pu générer 6 chiffres. Ce n’était pas moi le problème. C’était le système.</p>
+<p class="mt-4 text-black/70">La vérité ? Personne ne nous apprend à gérer nos idées comme des actifs. On nous dit “trouve une niche, lance ton business”… mais jamais “crée un processus qui transforme chaque idée en opportunité monétisable.”</p>
+<p class="mt-4 text-black/70">Plutôt que de lancer un seul business, j’ai décidé de bâtir une ferme d’idées. Un écosystème où chaque graine d’inspiration peut devenir un produit, une offre, un business… et même un actif revendable.</p>
+<p class="mt-4 text-black/70">C’est là le déclic : MindFarm™ n’est pas une formation de plus, c’est la capacité de te créer un portefeuille d’actifs immatériels. Chaque idée packagée peut soit être exploitée par toi, soit revendue à d’autres créateurs, freelances, ou boîtes en manque d’innovation. Exactement comme le font les incubateurs ou les startup studios, mais adapté aux créateurs indépendants.</p>
+<p class="mt-4 text-black/70">C’est la naissance de MindFarm™ : le premier système qui te permet de cultiver, sélectionner, packager, vendre… et revendre tes idées en continu.</p>
+<h3 class="mt-8 font-bold text-lg">Ce que j’ai appris (et que les plus grands appliquent) :</h3>
+<ul class="mt-4 grid gap-3 text-black/70 text-sm">
+<li>• ❌ Les erreurs classiques : pas de validation terrain, des offres floues, aucun tunnel de conversion.</li>
+<li>• 💡 La révélation : penser comme un architecte des idées plutôt que comme un exécutant.</li>
+<li>• 🌱 Le différenciateur : une ferme d’idées → pas un business unique, mais un flux infini d’opportunités.</li>
+<li>• 🔬 La méthode des pros : Validation rapide façon Silicon Valley (MVP, signaux d’achat réels, micro-tests).</li>
+<li>• Création d’offres inspirées du Value Ladder de Russell Brunson et du branding premium de marques comme Apple.</li>
+<li>• Storytelling calibré sur les frameworks de Netflix et des copywriters à 50k€ la campagne.</li>
+<li>• Tunnels optimisés avec la logique CRO des agences à +100M€ de CA.</li>
+<li>• Gamification &amp; psychologie (scarcity, anticipation, dopamine loop) empruntées aux apps qui rendent addict.</li>
+<li>• 💸 L’angle unique : MindFarm™ t’offre plus qu’un business → tu construis un portefeuille d’actifs immatériels (tes idées packagées).</li>
+<li>  Tu peux les exploiter toi-même.</li>
+<li>  Ou les revendre à d’autres (créateurs, boîtes, incubateurs).</li>
+<li>• ✅ Le résultat : une offre claire, un tunnel qui convertit, un lancement qui claque, et surtout un système qui tourne en boucle.</li>
+</ul>
+</div>
+<div class="rounded-2xl border border-black/10 p-8 bg-gradient-to-br from-white to-[#f7f7f7]">
+<h3 class="font-bold text-lg">Ton parcours dans MindFarm™</h3>
+<div class="mt-6">
+<ol class="grid gap-3">
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">01. Audit</p><p class="text-black/70">On audite tes idées et tu choisis la meilleure base.</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">02. Validation</p><p class="text-black/70">On valide par le terrain et on capte des signaux d’achat.</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">03. Packaging &amp; Pricing</p><p class="text-black/70">On packagise, on positionne et on fixe le prix intelligemment.</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">04. Tunnels</p><p class="text-black/70">On branche les tunnels de vente (modèles &gt; 30% de conv.).</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">05. Hype</p><p class="text-black/70">On scénarise la désirabilité (Hype Loop™).</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">06. Psychologie</p><p class="text-black/70">On installe les boucles psychologiques qui fidélisent.</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">07. Automatisation</p><p class="text-black/70">On automatise pour que le système tourne sans toi.</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">08. Actifs immatériels</p><p class="text-black/70">On construit ton portefeuille d’actifs (exploiter ou revendre).</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">09. Scaling</p><p class="text-black/70">On prépare le passage du solo à la machine qui grossit.</p></div>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-2 h-2.5 w-2.5 rounded-full bg-[var(--brand-red)]"></span>
+<div><p class="font-semibold">10. Position</p><p class="text-black/70">On verrouille ta position pour devenir inoubliable.</p></div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== MUR DE PREUVES (masonry / tetris) ===== -->
+
+<section id="proof-wall" class="on-dark">
+  <style>
+    #proof-wall .wrap{max-width:1100px;margin:0 auto;padding:0 16px;}
+    #proof-wall h2{font:800 clamp(26px,4.2vw,44px)/1.2 Inter,system-ui,Arial,sans-serif;margin:0 0 8px;text-align:center;}
+    #proof-wall p.lead{color:rgba(255,255,255,.72);margin:8px auto 22px;max-width:720px;text-align:center;font:500 14px/1.65 Inter,system-ui,Arial,sans-serif;}
+    #proof-wall .big-proof{margin:14px auto 0; max-width:1100px; border-radius:16px; border:1px solid rgba(255,255,255,.12); overflow:hidden; background:rgba(255,255,255,.04);}
+    #proof-wall .big-proof img{ width:100%; height:auto; display:block; object-fit:contain; background:#121316; }
+    #proof-wall{padding:72px 0 86px;}
+  </style>
+  <div class="wrap">
+    <div class="pf-head">
+      <h2>Ils récoltent déjà des résultats explosifs… et ce n'est que le début.</h2>
+      <p class="lead">
+        Tandis que la majorité stagne avec des marges ridicules, les membres de MindFarm affichent déjà +80% de marges en moyenne.<br/>
+        Chaque jour, de nouvelles idées poussent et se transforment en cash flow.<br/>
+        Le plus fou ? Tu arrives au tout début de la moisson.
+      </p>
+    </div>
+    <figure class="big-proof">
+      <img src="assets/proofs/hero.webp" alt="Grand témoignage (1920x1080)" loading="lazy" />
+    </figure>
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="relative bg-white text-black" id="faq">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="max-w-3xl">
+<h2 class="text-3xl sm:text-4xl font-extrabold">FAQ</h2>
+<p class="mt-2 text-black/60">Pas d’enfumage. Des réponses vraies, pensées pour casser les excuses et te faire avancer.</p>
+</div>
+<div class="faq-acc mt-10  md: gap-6">
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Et si je n’ai pas d’idées ? (ça a toujours été mon problème…)</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>Tu crois que c’est ton blocage, mais c’est notre point de départ. MindFarm™ ne dépend pas de ton inspiration : on te donne une méthode pour générer un flux constant d’idées.</p>
+<p><strong>Et si vraiment tu pars de zéro, on te fournit des idées prêtes à l’emploi.</strong> Ici, personne ne repart à vide.</p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Je n’ai pas le temps… (c’est déjà le chaos dans ma vie)</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>Tu penses manquer de temps, mais tu en perds déjà à scroller, hésiter et douter. MindFarm™ se fait en blocs courts.</p>
+<p><strong>En 7 jours, tu as un actif concret.</strong> Le vrai problème n’est pas ton temps, mais ta priorité.</p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Je ne suis pas créatif… (je ne sais pas inventer)</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>La créativité n’est pas un “don”, c’est une mécanique. Ceux qui réussissent n’attendent pas l’inspiration, ils l’orchestrent.</p>
+<p>Avec MindFarm™, tu déclenches un flux d’idées <strong>même si tu te crois “pas créatif”.</strong></p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Est-ce que ça marche dans mon domaine ?</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>Coach, formateur, freelance, créateur, entrepreneur… <strong>tous</strong> partent d’une idée. Et nous transformons ces idées en business.</p>
+<p>Si ton marché existe, MindFarm™ fonctionne pour toi. <em>La vraie question : restes‑tu spectateur pendant que d’autres avancent ?</em></p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">C’est trop cher… (je n’ose pas investir)</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>Trop cher par rapport à quoi ? À Netflix ? Aux restos ? À des années de stagnation ? Une seule idée transformée en business peut rembourser <strong>10, 100, 1000×</strong> l’investissement.</p>
+<p>Et soyons clairs : <strong>si tu es ici, ce n’est pas par curiosité.</strong> Au fond, tu sais que ta vie actuelle ne te suffit pas. Si tout allait bien, tu n’aurais pas cliqué.</p>
+<p>La vraie question n’est pas “combien ça coûte”, mais <strong>combien ça te coûte de rester exactement là où tu es.</strong></p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Et si je procrastine ? (je me connais trop bien…)</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>MindFarm™ est conçu pour tuer la procrastination : étapes claires, micro‑victoires, zéro surcharge.</p>
+<p>Tu n’as pas besoin d’une motivation héroïque : le système te porte. Et si tu repousses malgré ça… alors ce n’était pas une question de temps.</p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Et si je n’y arrive pas ? (j’ai déjà échoué ailleurs…)</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>Tu ne peux pas perdre. Dans le pire des cas, tu repars avec :</p>
+<ul class="clean">
+<li><span class="tick"></span><span>Un portefeuille d’idées validées.</span></li>
+<li><span class="tick"></span><span>Une méthode réutilisable à l’infini.</span></li>
+<li><span class="tick"></span><span>Des actifs exploitables dès maintenant.</span></li>
+</ul>
+<p><strong>Le seul échec : ne pas commencer.</strong></p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Pourquoi MindFarm™ et pas une autre formation ?</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>Parce que <strong>ce n’est pas une formation</strong>. Une formation t’explique. MindFarm™ t’incube.</p>
+<p>On ne te noie pas de théorie : on t’équipe d’un <strong>système</strong> qui transforme tes idées en actifs. Comme un accélérateur, mais pour ton propre cerveau.</p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Concrètement, que vais‑je apprendre et recevoir ?</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<p>Tu reçois un <strong>arsenal stratégique</strong> :</p>
+<ul class="clean">
+<li><span class="tick"></span><span>Créer des <strong>offres irrésistibles</strong>.</span></li>
+<li><span class="tick"></span><span>Scénariser le désir avec le <strong>HypeLoop™</strong>.</span></li>
+<li><span class="tick"></span><span>Construire un tunnel de vente psychologique (<strong>Vortex™</strong>).</span></li>
+<li><span class="tick"></span><span>Te cloner avec l’IA (<strong>Clone Invisible™</strong>).</span></li>
+<li><span class="tick"></span><span>Scaler sans t’éparpiller (<strong>Effet Hydra™</strong>).</span></li>
+<li><span class="tick"></span><span>Devenir inoubliable (<strong>Héritage Numérique™</strong>).</span></li>
+</ul>
+<p>Bref : une boîte à outils marketing + business que tu peux utiliser tout de suite.</p>
+</div></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span class="mark"></span>
+<span class="title">Quels objectifs puis‑je atteindre avec MindFarm™ ?</span>
+<svg class="chev" height="18" viewbox="0 0 24 24" width="18"><path d="M7 10l5 5 5-5z" fill="currentColor"></path></svg>
+</button>
+<div class="faq-a"><div class="inner">
+<ul class="clean">
+<li><span class="tick"></span><span>Une <strong>offre prête à vendre en 7 jours</strong>.</span></li>
+<li><span class="tick"></span><span>Un <strong>flux constant d’idées validées</strong>.</span></li>
+<li><span class="tick"></span><span>Une <strong>hype massive</strong> avant lancement (HypeLoop™).</span></li>
+<li><span class="tick"></span><span>Un business <strong>automatisé</strong> qui tourne même sans toi.</span></li>
+<li><span class="tick"></span><span>Un <strong>portefeuille d’actifs</strong> à exploiter, scaler ou revendre.</span></li>
+</ul>
+<p><strong>Objectif final :</strong> ne plus jamais être bloqué — avancer plus vite que 99% des autres.</p>
+</div></div>
+</div>
+</div>
+</div>
+</section>
+<section class="relative bg-white text-black" id="apply">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="grid md:grid-cols-2 gap-10 items-start">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black text-white text-xs">Sélection ultra‑limitée</div>
+<h2 class="mt-4 class-title text-3xl sm:text-4xl font-extrabold">Postuler au Coaching Pro</h2>
+<p class="mt-3 text-black/70">Accompagnement 1:1 premium. Objectif : passer de l’idée à une <strong>offre qui vend</strong> en 30 jours.</p>
+<ul class="mt-6 space-y-3 text-sm text-black/80">
+<li>• <strong>Offre prête</strong> : positionnement, promesse, packaging &amp; pricing.</li>
+<li>• <strong>Actifs de vente</strong> : page d’offre (wireframe), scripts DM/emails/vidéo, plan contenu 30 jours.</li>
+<li>• <strong>Tunnel MV validé</strong> : pages + séquence + tracking (structure prête à brancher).</li>
+<li>• <strong>Plan de lancement</strong> semaine par semaine + jalons.</li>
+<li>• <strong>Format</strong> : 4 sessions 1:1 (45–60 min) + support asynchrone 5j/7 (retours 24–48h).</li>
+<li>• <strong>Garantie béton</strong> : offre prête en 30 jours ou <strong>100% remboursé</strong>.</li>
+<li>• <strong>Process</strong> : candidature sérieuse → réponse 24–48h (+ feedback si non retenu).</li>
+</ul>
+</div>
+<div>
+<form action="https://formspree.io/f/xyzdklaj" class="rounded-2xl border border-black/10 p-6 shadow-sm bg-gradient-to-br from-white to-[#f7f7f7]" method="POST">
+<div class="grid gap-5">
+<div class="grid md:grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-semibold mb-1">Nom &amp; Prénom</label>
+<input class="w-full rounded-xl border border-black/20 px-3 py-2 bg-white text-black" name="name" placeholder="Ex. Alex Martin" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-1">Email</label>
+<input class="w-full rounded-xl border border-black/20 px-3 py-2 bg-white text-black" name="email" placeholder="alex@email.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-semibold mb-1">Ta situation actuelle</label>
+<select class="w-full rounded-xl border border-black/20 px-3 py-2 bg-white text-black" name="situation" required="">
+<option value="">Choisir…</option>
+<option>Étudiant</option>
+<option>Salarié</option>
+<option>Freelance</option>
+<option>Entrepreneur</option>
+<option>En reconversion</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-1">Ta disponibilité (hebdo)</label>
+<select class="w-full rounded-xl border border-black/20 px-3 py-2 bg-white text-black" name="disponibilite" required="">
+<option value="">Choisir…</option>
+<option>5–10h / semaine</option>
+<option>10–20h / semaine</option>
+<option>+20h / semaine</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-1">Ton objectif (30 jours)</label>
+<textarea class="w-full rounded-xl border border-black/20 px-3 py-2 bg-white text-black" name="objectif_30j" placeholder="Ex. Lancer une offre à 990€ avec un tunnel simple et un plan HypeLoop™" required="" rows="3"></textarea>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-1">Quel budget es‑tu prêt à consacrer à ton lancement pour atteindre tes objectifs ?</label>
+<div class="mt-2 grid sm:grid-cols-2 gap-2 text-sm">
+<label class="flex items-center gap-2 border border-black/10 rounded-lg px-3 py-2 bg-white">
+<input name="budget" required="" type="radio" value="&lt;500"/> <span>Moins de 500 €</span>
+</label>
+<label class="flex items-center gap-2 border border-black/10 rounded-lg px-3 py-2 bg-white">
+<input name="budget" type="radio" value="500-1000"/> <span>500 – 1 000 €</span>
+</label>
+<label class="flex items-center gap-2 border border-black/10 rounded-lg px-3 py-2 bg-white">
+<input name="budget" type="radio" value="1000-2000"/> <span>1 000 – 2 000 €</span>
+</label>
+<label class="flex items-center gap-2 border border-black/10 rounded-lg px-3 py-2 bg-white">
+<input name="budget" type="radio" value="2000+"/> <span>Plus de 2 000 €</span>
+</label>
+</div>
+</div>
+<div class="flex items-start">
+<input class="mt-1" id="engagement" name="engagement" required="" type="checkbox"/>
+<label class="ml-2 text-sm" for="engagement">Je m’engage à appliquer sérieusement la méthode.</label>
+</div>
+<!-- Redirection après succès (optionnelle) -->
+<input name="_redirect" type="hidden" value="https://example.com/merci.html"/>
+<div>
+<button class="button-pro w-full inline-flex items-center justify-center rounded-2xl px-5 py-3 bg-[var(--brand-red)] text-black font-bold shadow-soft hover:opacity-90" type="submit">Envoyer ma candidature →</button>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- FINAL CTA -->
+<section class="relative">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+<h2 class="text-3xl sm:text-4xl font-extrabold">Chaque idée est une graine. Les visionnaires la cultivent. Les autres l’achètent plus tard.</h2>
+<a class="button-pro mt-8 inline-flex items-center gap-2 rounded-2xl px-8 py-4 bg-[var(--brand-red)] text-black font-bold shadow-soft hover:opacity-90" href="#pricing">Je réserve ma place →</a>
+<p class="mt-3 text-xs text-white/60">Nombre de places limité. Programme premium, places attribuées par ordre d’arrivée.</p>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<script>
+    // Mobile menu toggle
+    const openMenu = document.getElementById('openMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    openMenu?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Countdown 24h loop (affiche dans #countdown si présent)
+    function startCountdown(duration) {
+      const el = document.getElementById('countdown');
+      if (!el) return;
+      let timer = duration, hours, minutes, seconds;
+      setInterval(() => {
+        hours = parseInt(timer / 3600, 10);
+        minutes = parseInt((timer % 3600) / 60, 10);
+        seconds = parseInt(timer % 60, 10);
+        hours = hours < 10 ? '0' + hours : hours;
+        minutes = minutes < 10 ? '0' + minutes : minutes;
+        seconds = seconds < 10 ? '0' + seconds : seconds;
+        el.textContent = hours + ':' + minutes + ':' + seconds;
+        if (--timer < 0) timer = duration; // reset loop
+      }, 1000);
+    }
+
+    // Activer le compte à rebours dans la section pricing
+    const twentyFourHours = 24 * 60 * 60;
+    startCountdown(twentyFourHours);
+  </script>
+<script>
+// ===== MindFarm FAQ Premium Script (single instance, strict one-open, resilient) =====
+(function(){
+  function setMaxHeight(panel, open){
+    if(!panel) return;
+    if(open){
+      // Temporarily set to 'auto' to measure natural height, then set pixel height
+      panel.style.maxHeight = 'none';
+      const h = panel.scrollHeight;
+      panel.style.maxHeight = h + 'px';
+    } else {
+      panel.style.maxHeight = 0;
+    }
+  }
+  function closeAll(container){
+    container.querySelectorAll('.faq-item').forEach(it=>{
+      it.classList.remove('open');
+      setMaxHeight(it.querySelector('.faq-a'), false);
+    });
+  }
+  function initAcc(acc){
+    // Close all then open exactly the first only
+    closeAll(acc);
+    const first = acc.querySelector('.faq-item');
+    if(first){
+      first.classList.add('open');
+      setMaxHeight(first.querySelector('.faq-a'), true);
+    }
+    // Delegate clicks
+    acc.addEventListener('click', (e)=>{
+      const btn = e.target.closest('.faq-q');
+      if(!btn || !acc.contains(btn)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      closeAll(acc);
+      if(!isOpen){
+        item.classList.add('open');
+        setMaxHeight(item.querySelector('.faq-a'), true);
+      }
+    }, true);
+  }
+  function reflow(acc){
+    // Keep heights correct on resize
+    const open = acc.querySelector('.faq-item.open .faq-a');
+    if(open) setMaxHeight(open, true);
+  }
+  window.addEventListener('load', ()=>{
+    document.querySelectorAll('#faq .faq-acc').forEach(initAcc);
+    window.addEventListener('resize', ()=>{
+      document.querySelectorAll('#faq .faq-acc').forEach(reflow);
+    });
+  });
+})();
+</script><script>
+(function(){
+  function closeAllFaq(){
+    document.querySelectorAll('#faq .faq-item').forEach(function(it){
+      it.classList.remove('open');
+      var btn = it.querySelector('.faq-q');
+      if(btn){ btn.setAttribute('aria-expanded','false'); }
+      var panel = it.querySelector('.faq-a');
+      if(panel){ panel.style.maxHeight = 0; }
+    });
+  }
+  // Close on load
+  window.addEventListener('load', closeAllFaq);
+  // Close when the FAQ section enters the viewport (user "arrives" to it)
+  var faqSection = document.getElementById('faq');
+  if('IntersectionObserver' in window && faqSection){
+    var seen = false;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting && !seen){
+          seen = true;
+          closeAllFaq();
+        }
+      });
+    }, {root:null, threshold:0.2});
+    io.observe(faqSection);
+  }
+})();
+</script>
+<footer class="border-t border-white/10 py-10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-6 items-center">
+<p class="text-white/60 text-sm">© <span id="year"></span> MindFarm™ — Architecte des idées. Tous droits réservés.</p>
+<div class="md:text-right text-sm text-white/60"><a class="hover:text-white" href="cgv.html">CGV</a> · <a class="hover:text-white" href="mentions-legales.html">Mentions légales</a> · <a class="hover:text-white" href="politique-confidentialite.html">Politique de confidentialité</a> · <a class="hover:text-white" href="contact.html">Contact</a></div>
+</div>
+</footer>
+<script>
+  (function(){ try{ var y=document.getElementById('year'); if(y){ y.textContent = new Date().getFullYear(); } }catch(e){} })();
+</script>
+<!-- MF: smooth-scroll sticky header (ghost-anchor aware) -->
+<script>
+(function(){
+  const header = document.querySelector('header');
+  document.addEventListener('click', function(e){
+    const a = e.target.closest('a[href^="#"]');
+    if(!a) return;
+    const href = a.getAttribute('href');
+    if(!href || href === '#') return;
+    const id = href.slice(1);
+    if(!id) return;
+    const el = document.getElementById(id);
+    if(!el) return; // Laisser le comportement par défaut si l'ID n'existe pas
+    e.preventDefault();
+    const rect = el.getBoundingClientRect();
+    const isGhost = el.classList.contains('anchor-ghost') || rect.height < 8;
+    const y = rect.top + window.scrollY;
+    const offset = isGhost ? 0 : ((header && header.offsetHeight) ? header.offsetHeight + 16 : 0);
+    window.scrollTo({ top: Math.max(y - offset, 0), behavior: 'smooth' });
+  }, { passive: false });
+})();
+</script>
+<!-- MF: nav active observer -->
+<script>
+(function(){
+  const linksDesktop = Array.from(document.querySelectorAll('header nav a[href^="#"]'));
+  const linksMobile  = Array.from(document.querySelectorAll('#mobileMenu a[href^="#"]'));
+  const links = [...linksDesktop, ...linksMobile];
+  if(!links.length) return;
+  const ids = Array.from(new Set(links.map(a => a.getAttribute('href')).filter(Boolean).map(h => h.replace(/^#/, ''))));
+  const sections = ids.map(id => document.getElementById(id)).filter(Boolean);
+
+  function setActive(id){
+    links.forEach(a => {
+      const active = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('text-[var(--brand-red)]', active);
+      a.setAttribute('aria-current', active ? 'page' : 'false');
+    });
+  }
+
+  const obs = new IntersectionObserver((entries)=>{
+    const visible = entries.filter(e => e.isIntersecting).sort((a,b)=> b.intersectionRatio - a.intersectionRatio)[0];
+    if(visible) setActive(visible.target.id);
+  }, { rootMargin: '-40% 0px -50% 0px', threshold: [0.25, 0.5, 0.75, 0.95] });
+
+  sections.forEach(s => obs.observe(s));
+})();
+</script>
+<!-- MFRES: counters -->
+<script>(function(){
+  const els=[...document.querySelectorAll('.od')]; if(!els.length) return;
+  const ease=t=>1-Math.pow(1-t,4);
+  const run=el=>{
+    const end=parseFloat(el.dataset.to||'0');
+    const dur=1200;
+    const suffix = el.dataset.suffix || '';
+    const format = el.dataset.format || '';
+    const hasDecimal = Math.abs(end - Math.round(end)) > 1e-9;
+    const fmt = new Intl.NumberFormat('fr-FR', {
+      minimumFractionDigits: hasDecimal?1:0,
+      maximumFractionDigits: hasDecimal?1:0
+    });
+    let st;
+    const f=ts=>{
+      st??=ts;
+      const p=Math.min(1,(ts-st)/dur);
+      const v=end*ease(p);
+      el.textContent = fmt.format(v) + (suffix && p<1 ? '' : suffix);
+      if(p<1){ requestAnimationFrame(f); }
+      else {
+        if(format==='rating'){ el.textContent = fmt.format(end) + ' /5'; }
+        else if(format==='pct'){ el.textContent = fmt.format(end) + ' %'; }
+        else if(suffix){ el.textContent = fmt.format(end) + suffix; }
+        else { el.textContent = fmt.format(end); }
+      }
+    };
+    requestAnimationFrame(f);
+  };
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ run(e.target); io.unobserve(e.target); } }),{threshold:.6});
+  els.forEach(el=>io.observe(el));
+})();</script>
+
+<script>
+// Mobile menu toggle (no layout shift)
+(function(){
+  const btn = document.getElementById('openMenu');
+  const menu = document.getElementById('mobileMenu');
+  if(!btn || !menu) return;
+  btn.addEventListener('click', ()=>{
+    menu.classList.toggle('hidden');
+  });
+  // Close menu on anchor click
+  menu.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', ()=> menu.classList.add('hidden'));
+  });
+})();
+
+// Simple number counters for .od elements (with reduced-motion respect)
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const els = document.querySelectorAll('.od');
+  const ease = (t)=> t<.5? 2*t*t : 1 - Math.pow(-2*t+2,2)/2;
+  els.forEach(el=>{
+    const to = parseFloat(el.getAttribute('data-to') || '0');
+    const fmt = el.getAttribute('data-format') || 'int';
+    const suff = el.getAttribute('data-suffix') || '';
+    const dur = 1400;
+    let st = null;
+    function step(ts){
+      if(!st) st = ts;
+      const t = Math.min(1, (ts - st)/dur);
+      let val = to * ease(t);
+      if(fmt === 'pct') val = Math.round(val) + '%';
+      else if(fmt === 'rating') val = (Math.round(val*10)/10).toFixed(1);
+      else val = Math.round(val);
+      el.textContent = val + (fmt==='pct' ? '' : '') + (suff||'');
+      if(t<1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  });
+})();
+</script>
+
+<script>
+// FAQ — single-open + column layout friendly
+(function(){
+  const root = document.querySelector('.faq-acc');
+  if(!root) return;
+  const items = Array.from(root.querySelectorAll('.faq-item'));
+  // init closed
+  items.forEach(it=>{
+    const a = it.querySelector('.faq-a');
+    it.classList.remove('open');
+    if(a){ a.style.maxHeight = '0px'; }
+  });
+  // delegated click
+  root.addEventListener('click', (e)=>{
+    const q = e.target.closest('.faq-q');
+    if(!q || !root.contains(q)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const it = q.closest('.faq-item');
+    const a = it && it.querySelector('.faq-a');
+    if(!it || !a) return;
+    const isOpen = it.classList.contains('open');
+    // close others
+    items.forEach(other=>{
+      if(other !== it){
+        other.classList.remove('open');
+        const pa = other.querySelector('.faq-a');
+        if(pa) pa.style.maxHeight = '0px';
+      }
+    });
+    // toggle clicked
+    if(isOpen){
+      it.classList.remove('open');
+      a.style.maxHeight = '0px';
+    }else{
+      it.classList.add('open');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    }
+  }, {passive:false});
+})();
+</script>
+</body></html>
